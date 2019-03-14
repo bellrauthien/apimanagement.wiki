@@ -38,8 +38,8 @@ There are multiple options to describe, document and model APIs. The most common
 
 ## Comparison
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Platform                    | RAML  | Open API  | API Blueprint  |
+| --------------------------  | ------| ----------| ---------------|
+| Oracle API Platform (Apiary)|       |     X     |        X       |
+| MuleSoft Anypoint Platform  |   X   |     X     |                |
+| Google Apigee               |       |     X     |                |
