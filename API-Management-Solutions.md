@@ -55,7 +55,9 @@ For this kind of solutions, there are basically these three types of deployment:
 ## Comparison
 
 M: Managers (Application and API Manager)
+
 G: Gateway
+
 
 | Platform                    | Cloud | Hybrid | On Premise  |
 | --------------------------  | ------| -------| ------------|
