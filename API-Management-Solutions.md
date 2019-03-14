@@ -27,3 +27,19 @@ The common features of an API Management Platform are the following:
 ## Reviews
 
 ![image](https://user-images.githubusercontent.com/24555765/54379885-ec294880-464f-11e9-8335-c7e739284771.png)
+
+# Notations
+
+There are multiple options to describe, document and model APIs. The most common are:
+
+* RAML - modeling language
+* Open API (Swagger) - document and description language
+* API Blueprint - document and description language
+
+## Comparison
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
