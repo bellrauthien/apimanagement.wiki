@@ -26,3 +26,4 @@ The common features of an API Management Platform are the following:
 
 ## Reviews
 
+![image](https://user-images.githubusercontent.com/24555765/54379885-ec294880-464f-11e9-8335-c7e739284771.png)
