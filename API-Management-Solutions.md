@@ -62,5 +62,5 @@ G: Gateway
 | Platform                    | Cloud | Hybrid | On Premise  |
 | --------------------------  | ------| -------| ------------|
 | Oracle API Platform         |  M-G  |    G   |     G       |
-| MuleSoft Anypoint Platform  |  M-G  |    M   |     M       |
+| MuleSoft Anypoint Platform  |  M-G  |  M-G   |     M-G     |
 | Google Apigee               |  M-G  |        |             |
