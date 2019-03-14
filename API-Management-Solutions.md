@@ -115,3 +115,27 @@ Time to provision one instance of each solution into the cloud.
 | MuleSoft | Less than 01 minute to have it up and running in the cloud. |
 | APigee   | Less than 01 minute to have it up and running in the cloud. |
 | Oracle   | It takes some time to provision your account, and then the Gateway deployment, will take a while. It is actually very error prone. |
+
+# iPaaS?
+
+The solution has iPaaS capabilities (integration flows).
+
+## Comparison
+
+| Solution | iPaaS (integration flows) |
+| -------- | ------------------------- |
+| MuleSoft | X                         |
+| APigee   |                           |
+| Oracle   |                           |
+
+# Architecture
+
+How the solutions are deployed and which technology is used.
+
+## Comparison
+
+| Solution | Technology                            |
+| -------- | ------------------------------------- |
+| MuleSoft | Container and K8s ready               |
+| APigee   | Container and K8s ready               |
+| Oracle   | The gateway relies on WebLogic        |
