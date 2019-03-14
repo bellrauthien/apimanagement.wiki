@@ -17,3 +17,12 @@ The common features of an API Management Platform are the following:
 # What Forrester says
 
 ![API Management Solutions - Forrester Q4 2018](https://wso2.cachefly.net/wso2/sites/all/forrester-cdn/images/forrester-report-q4-2018-landing-graph.svg)
+
+# What Gartner says
+
+## Magic Cuadrant
+
+![Gartner Magic Quadrant for Full Life Cycle API Management (2018)](https://pbs.twimg.com/media/DcSPi5EV4AAkNGq.jpg)
+
+## Reviews
+
