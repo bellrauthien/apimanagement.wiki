@@ -82,3 +82,21 @@ Features listed above comparison for each solution.
 | Applications Manager                       | Runtime Manager              | Edge Publish       | API Manager           |
 | Analytics and Monitoring                   | Management Center            | Edge Analyze       | API Manager           |
 | Reporting                                  | Custom Dashboards and Alerts | Edge Analyze       |                       |
+
+# Rating
+
+Here is the rating (according to our point of view and developer experience) of each platform.
+
+## Comparison
+
+| Feature                                    | MuleSoft                     | Apigee             | Oracle                |
+| -----------------------------------------  | ---------------------------- | ------------------ | --------------------- |
+| API Manager                                | *****            | Edge               | API Manager           |
+| API Portal                                 | Exchange and Public Portals  | Edge Portals       | API Developers Portal |
+| API Gateway                                | API Manager                  | Edge Microgateway  | API Developers Portal |
+| API Design Tool                            | Design Center and Studio     | Edge Develop       | Apiary                |
+| API Catalog (internal and external)        | Exchange and Public Portals  | Edge Publish       |                       |
+| Access Manager (internal and external)     | Access Management            | API Services BaaS  | Through Oracle IDCS   |
+| Applications Manager                       | Runtime Manager              | Edge Publish       | API Manager           |
+| Analytics and Monitoring                   | Management Center            | Edge Analyze       | API Manager           |
+| Reporting                                  | Custom Dashboards and Alerts | Edge Analyze       |                       |
