@@ -43,3 +43,22 @@ There are multiple options to describe, document and model APIs. The most common
 | Oracle API Platform (Apiary)|       |     X     |        X       |
 | MuleSoft Anypoint Platform  |   X   |     X     |                |
 | Google Apigee               |       |     X     |                |
+
+# Deployment strategies
+
+For this kind of solutions, there are basically these three types of deployment:
+
+* Cloud
+* Hybrid
+* On-Premise
+
+## Comparison
+
+M: Managers (Application and API Manager)
+G: Gateway
+
+| Platform                    | Cloud | Hybrid | On Premise  |
+| --------------------------  | ------| -------| ------------|
+| Oracle API Platform         |  M-G  |    G   |     G       |
+| MuleSoft Anypoint Platform  |  M-G  |    M   |     M       |
+| Google Apigee               |  M-G  |        |             |
