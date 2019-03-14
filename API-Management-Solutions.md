@@ -54,7 +54,7 @@ For this kind of solutions, there are basically these three types of deployment:
 
 ## Comparison
 
-M: Managers (Application and API Manager)
+M: Managers (Application and API Managers)
 
 G: Gateway
 
