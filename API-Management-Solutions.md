@@ -1,5 +1,19 @@
 The objective of this Wiki is to document the different features of some API Management Solutions. This will be updated and mantained by the REAL members (Red Expert Alliance).
 
+# Common features
+
+The common features of an API Management Platform are the following:
+
+* API Manager
+* API Portal
+* API Gateway
+* API Design Tool
+* API Catalog (internal and external)
+* Access Manager (internal and external)
+* Applications Manager
+* Analytics and Monitoring
+* Reporting
+
 # What Forrester says
 
 ![API Management Solutions - Forrester Q4 2018](https://wso2.cachefly.net/wso2/sites/all/forrester-cdn/images/forrester-report-q4-2018-landing-graph.svg)
