@@ -13,6 +13,7 @@ The common features of an API Management Platform are the following:
 * Applications Manager
 * Analytics and Monitoring
 * Reporting
+* Mock Server
 
 # What Forrester says
 
@@ -82,6 +83,7 @@ Features listed above comparison for each solution.
 | Applications Manager                       | Runtime Manager              | Edge Publish       | API Manager           |
 | Analytics and Monitoring                   | Management Center            | Edge Analyze       | API Manager           |
 | Reporting                                  | Custom Dashboards and Alerts | Edge Analyze       |                       |
+| Mock Server                                | Built-in mock server         | Through API Studio | Through Apiary        |
 
 # Rating
 
@@ -89,14 +91,27 @@ Here is the rating (according to our point of view and developer experience) of 
 
 ## Comparison
 
-| Feature                                    | MuleSoft                     | Apigee             | Oracle                |
-| -----------------------------------------  | ---------------------------- | ------------------ | --------------------- |
-| API Manager                                | *****            | Edge               | API Manager           |
-| API Portal                                 | Exchange and Public Portals  | Edge Portals       | API Developers Portal |
-| API Gateway                                | API Manager                  | Edge Microgateway  | API Developers Portal |
-| API Design Tool                            | Design Center and Studio     | Edge Develop       | Apiary                |
-| API Catalog (internal and external)        | Exchange and Public Portals  | Edge Publish       |                       |
-| Access Manager (internal and external)     | Access Management            | API Services BaaS  | Through Oracle IDCS   |
-| Applications Manager                       | Runtime Manager              | Edge Publish       | API Manager           |
-| Analytics and Monitoring                   | Management Center            | Edge Analyze       | API Manager           |
-| Reporting                                  | Custom Dashboards and Alerts | Edge Analyze       |                       |
+| Feature                                    | MuleSoft | Apigee | Oracle |
+| -----------------------------------------  | -------- | ------ | ------ |
+| API Manager                                | *****    | *****  | ****   |
+| API Portal                                 | *****    | ***    | ****   |
+| API Gateway                                | ****     | ***    | ***    |
+| API Design Tool                            | *****    | *****  | ****   |
+| API Catalog (internal and external)        | *****    | ***    | ***    |
+| Access Manager (internal and external)     | ***      | ****   | ****   |
+| Applications Manager                       | ****     | *****  |        |
+| Analytics and Monitoring                   | ****     | *****  | ****   |
+| Reporting                                  | *****    | ****   | ***    |
+| Mock Server                                | *****    | **     | ****   |
+
+# Deployment time
+
+Time to provision one instance of each solution into the cloud.
+
+## Comparison
+
+| Solution | Time                                                        |
+| -------- | ----------------------------------------------------------- |
+| MuleSoft | Less than 01 minute to have it up and running in the cloud. |
+| APigee   | Less than 01 minute to have it up and running in the cloud. |
+| Oracle   | It takes some time to provision your account, and then the Gateway deployment, will take a while. It is actually very error prone. |
