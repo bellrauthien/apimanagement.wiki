@@ -139,3 +139,13 @@ How the solutions are deployed and which technology is used.
 | MuleSoft | Container and K8s ready               |
 | APigee   | Container and K8s ready               |
 | Oracle   | The gateway relies on WebLogic        |
+
+# Quoting
+
+Quoting experience in Latam market.
+
+| Solution | Quoting                                                            |
+| -------- | --------------------------------------------------------------------- |
+| MuleSoft | There is no local partners that can truly quote. It's a hard job.     |
+| APigee   | Price lists are not public, a large spreadsheet should be fullfilled. |
+| Oracle   | Price lists are public. Oracle sales team is always available.        |
