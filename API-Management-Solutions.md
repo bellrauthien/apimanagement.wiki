@@ -63,4 +63,22 @@ G: Gateway
 | --------------------------  | ------| -------| ------------|
 | Oracle API Platform         |  M-G  |    G   |     G       |
 | MuleSoft Anypoint Platform  |  M-G  |  M-G   |     M-G     |
-| Google Apigee               |  M-G  |        |             |
+| Google Apigee               |  M-G  |  M-G   |     G       |
+
+# Features
+
+Features listed above comparison for each solution.
+
+## Comparison
+
+| Feature                                    | MuleSoft                     | Apigee             | Oracle                |
+| -----------------------------------------  | ---------------------------- | ------------------ | --------------------- |
+| API Manager                                | Management Center            | Edge               | API Manager           |
+| API Portal                                 | Exchange and Public Portals  | Edge Portals       | API Developers Portal |
+| API Gateway                                | API Manager                  | Edge Microgateway  | API Developers Portal |
+| API Design Tool                            | Design Center and Studio     | Edge Develop       | Apiary                |
+| API Catalog (internal and external)        | Exchange and Public Portals  | Edge Publish       |                       |
+| Access Manager (internal and external)     | Access Management            | API Services BaaS  | Through Oracle IDCS   |
+| Applications Manager                       | Runtime Manager              | Edge Publish       | API Manager           |
+| Analytics and Monitoring                   | Management Center            | Edge Analyze       | API Manager           |
+| Reporting                                  | Custom Dashboards and Alerts | Edge Analyze       |                       |
